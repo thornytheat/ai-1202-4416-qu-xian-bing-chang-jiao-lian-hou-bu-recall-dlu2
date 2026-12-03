@@ -1,0 +1,242 @@
+{
+  "catalog": {
+    "draft": "late-feed",
+    "expected_generation": 1,
+    "changes": [
+      {
+        "operation": "upsert",
+        "sequence": 2,
+        "identifier": "coach-new",
+        "title": "滑冰基础周末教练组",
+        "detail": "周末教练组新增无记录续课成员。",
+        "source": "登记点5",
+        "district": "南区",
+        "category": "教练级别乙",
+        "partner": "compatible-primer",
+        "tags": [
+          "滑冰基础",
+          "市民冰场"
+        ],
+        "audience": [
+          "public"
+        ],
+        "opens": 1780000048,
+        "closes": 2051193840,
+        "capacity": 8,
+        "headcount": 3.0,
+        "fallback": 80,
+        "quality": 0.95,
+        "flags": []
+      },
+      {
+        "identifier": "coach-training",
+        "operation": "withdraw",
+        "sequence": 2
+      },
+      {
+        "operation": "upsert",
+        "sequence": 0,
+        "identifier": "coach-west",
+        "title": "滑冰基础应急代课组",
+        "detail": "应急代课需要能同时看护基础初学者。",
+        "source": "登记点3",
+        "district": "北区",
+        "category": "教练级别甲",
+        "partner": "specialty-layer",
+        "tags": [
+          "滑冰基础",
+          "市民冰场"
+        ],
+        "audience": [
+          "public"
+        ],
+        "opens": 1780000024,
+        "closes": 2051193720,
+        "capacity": 5,
+        "headcount": 3.0,
+        "fallback": 80,
+        "quality": 0.76,
+        "flags": []
+      },
+      {
+        "operation": "upsert",
+        "sequence": 2,
+        "identifier": "coach-west",
+        "title": "滑冰基础应急代课组",
+        "detail": "应急代课需要能同时看护基础初学者。",
+        "source": "登记点3",
+        "district": "北区",
+        "category": "教练级别甲",
+        "partner": "specialty-layer",
+        "tags": [
+          "滑冰基础",
+          "市民冰场"
+        ],
+        "audience": [
+          "public"
+        ],
+        "opens": 1780000024,
+        "closes": 2051193720,
+        "capacity": 8,
+        "headcount": 3.0,
+        "fallback": 80,
+        "quality": 0.76,
+        "flags": []
+      },
+      {
+        "operation": "upsert",
+        "sequence": 2,
+        "identifier": "coach-west",
+        "title": "滑冰基础应急代课组",
+        "detail": "应急代课需要能同时看护基础初学者。",
+        "source": "登记点3",
+        "district": "北区",
+        "category": "教练级别甲",
+        "partner": "specialty-layer",
+        "tags": [
+          "滑冰基础",
+          "市民冰场"
+        ],
+        "audience": [
+          "public"
+        ],
+        "opens": 1780000024,
+        "closes": 2051193720,
+        "capacity": 9,
+        "headcount": 3.0,
+        "fallback": 80,
+        "quality": 0.76,
+        "flags": []
+      },
+      {
+        "operation": "upsert",
+        "sequence": 2,
+        "identifier": "coach-empty",
+        "title": "滑冰基础寒假教练组",
+        "detail": "教练组根据近期签到表现接收候补。",
+        "source": "登记点2",
+        "district": "中区",
+        "category": "教练级别乙",
+        "partner": "compatible-primer",
+        "tags": [
+          "滑冰基础",
+          "市民冰场"
+        ],
+        "audience": [
+          "public"
+        ],
+        "opens": 1780000012,
+        "closes": 1780000000,
+        "capacity": 7,
+        "headcount": 3.0,
+        "fallback": 80,
+        "quality": 0.83,
+        "flags": []
+      }
+    ]
+  },
+  "publication": {
+    "draft": "late-feed",
+    "effective_at": 1780000600
+  },
+  "lexicon": {
+    "expected_generation": 1,
+    "effective_at": 1780000600,
+    "entries": [
+      {
+        "source": "冰刀入门",
+        "target": "",
+        "priority": 40
+      },
+      {
+        "source": "冰刀入门",
+        "target": "滑冰基础",
+        "priority": 23
+      },
+      {
+        "source": "市民冰场",
+        "target": "滑冰基础",
+        "priority": 12
+      }
+    ]
+  },
+  "policy": {
+    "expected_generation": 1,
+    "effective_at": 1780000600,
+    "rules": [
+      {
+        "kind": "suspend",
+        "selector": "identifier",
+        "subject": "coach-north",
+        "opens": 1780000600,
+        "closes": 2051193600,
+        "reason": "coach_registry_suspended"
+      }
+    ]
+  },
+  "observations": {
+    "expected_generation": 1,
+    "effective_at": 1780000600,
+    "rows": [
+      {
+        "identifier": "coach-new",
+        "field": "punctuality",
+        "sampled": 1780000590,
+        "received": 1780000615,
+        "schema": 2,
+        "unit": "pct",
+        "value": 94,
+        "origin": "registered"
+      },
+      {
+        "identifier": "coach-central",
+        "field": "punctuality",
+        "sampled": 1780000598,
+        "received": 1780000623,
+        "schema": 4,
+        "unit": "ratio",
+        "value": 0,
+        "origin": "registered"
+      },
+      {
+        "identifier": "coach-west",
+        "field": "punctuality",
+        "sampled": 1780000900,
+        "received": 1780000925,
+        "schema": 2,
+        "unit": "pct",
+        "value": 0,
+        "origin": "registered"
+      },
+      {
+        "identifier": "coach-west",
+        "field": "punctuality",
+        "sampled": 1780000612,
+        "received": 1780000608,
+        "schema": 2,
+        "unit": "pct",
+        "value": 20,
+        "origin": "registered"
+      },
+      {
+        "identifier": "coach-west",
+        "field": "unmapped_metric",
+        "sampled": 1780000240,
+        "received": 1780000265,
+        "schema": 2,
+        "unit": "pct",
+        "value": 1,
+        "origin": "registered"
+      }
+    ]
+  },
+  "query": {
+    "request_id": "after-feed",
+    "subject": "sample-reader",
+    "text": "冰刀入门",
+    "at": 1780000680,
+    "amount": 2,
+    "headcount": 3.0,
+    "limit": 4
+  }
+}
